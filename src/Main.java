@@ -64,5 +64,47 @@ public class Main {
             System.out.println("Formato de fecha inválido, use el formato dd/MM/yyyy.");
         }
     }
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+        char opcion;
+        try {
+            do {
+                mostrarMenu();
+                opcion = sc.nextLine().toLowerCase().charAt(0);
+
+                switch (opcion) {
+                    case 'a':
+                        solicitarCadena(sc);
+                        break;
+                    case 'b':
+                        visualizarCaracteres();
+                        break;
+                    case 'c':
+                        convertirAEntero();
+                        break;
+                    case 'd':
+                        convertirAFecha();
+                        break;
+                    case 'e':
+                        System.out.println("Programa finalizado");
+                        break;
+                    default:
+                        System.out.println("Opción no válida. Intente de nuevo.");
+                }
+            } while (opcion != 'e');
+        } catch (Exception e) {}
+
+        sc.close();
+
+
+
+
+
+
+
+
+
+
+    }}
 
 
