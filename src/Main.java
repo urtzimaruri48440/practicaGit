@@ -50,3 +50,19 @@ public class Main {
 
 
     }
+    public static void convertirAFecha(String cadena) {
+        if (cadena.isEmpty()) {
+            System.out.println("Primero debe ingresar una cadena (opción a).");
+            return;
+        }
+
+        DateTimeFormatter formato = DateTimeFormatter.ofPattern("dd/MM/yyyy");
+        try {
+            LocalDate fecha = LocalDate.parse(cadena, formato);
+            System.out.println("La cadena convertida a fecha es: " + fecha);
+        } catch (DateTimeParseException e) {
+            System.out.println("Formato de fecha inválido, use el formato dd/MM/yyyy.");
+        }
+    }
+
+
