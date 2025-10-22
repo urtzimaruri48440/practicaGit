@@ -13,3 +13,7 @@ public class Main {
         System.out.println("e) Finalizar.");
         System.out.print("Elige una opción: ");
     }
+    public static String solicitarCadena (Scanner scanner){
+        System.out.print("Introduce una cadena de caracteres: ");
+        return scanner.nextLine();
+    }
