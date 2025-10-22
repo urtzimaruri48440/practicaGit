@@ -17,3 +17,22 @@ public class Main {
         System.out.print("Introduce una cadena de caracteres: ");
         return scanner.nextLine();
     }
+    public static void visualizarCaracteres (Scanner scanner, String cadena) {
+
+        if (cadena.isEmpty()) {
+            System.out.println("Primero debe ingresar una cadena (opción a).");
+            return;
+        }
+
+        System.out.println("Ingrese la posicion de la cadena ");
+        try {
+            int x = Integer.parseInt(scanner.nextLine());
+            System.out.println("El caracter en la posicion " + x + "es " + cadena.charAt(x));
+        } catch (NumberFormatException e) {
+            System.out.println("El caracter no es valido");
+        } catch (StringIndexOutOfBoundsException e) {
+            System.out.println("El caracter esta fuera del rango de la cadena ");
+        }
+
+    }
+
