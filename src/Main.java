@@ -35,4 +35,18 @@ public class Main {
         }
 
     }
+    public static void convertirAEntero (String cadena) {
+        if (cadena.isEmpty()) {
+            System.out.println("Ingrese primero una cadena");
+            return;
+        }
+        try{
+            int numero = Integer.parseInt(cadena);
+            System.out.println("La cadena convertida a numero es " + numero);
+        } catch (NumberFormatException e) {
+            System.out.println("La cadena no se puede convertir a numero entero");
+        }
 
+
+
+    }
